@@ -8,6 +8,13 @@
   <meta property="og:title" content="Tomorrows — Your next move, not your last job">
   <meta property="og:description" content="The anonymous, future-focused professional network. LinkedIn is yesterday's news.">
   <meta name="theme-color" content="#ffffff">
+  <meta property="og:type" content="website">
+  <meta property="og:url" content="https://thetomorrows.com.au/">
+  <meta property="og:image" content="https://thetomorrows.com.au/og.png">
+  <meta property="og:image:width" content="1200">
+  <meta property="og:image:height" content="630">
+  <meta name="twitter:card" content="summary_large_image">
+  <meta name="twitter:image" content="https://thetomorrows.com.au/og.png">
   <link rel="icon" href="favicon.svg" type="image/svg+xml">
   <link rel="preconnect" href="https://fonts.googleapis.com">
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
@@ -288,6 +295,19 @@
     .signup button{justify-content:center;border:0;font:inherit;font-weight:600}
     .signup small{font-size:12px;color:#8a8a86}
     .signup small a{color:#c9c9c5}
+
+    /* Founder */
+    .founder{display:grid;grid-template-columns:.85fr 1.15fr;gap:clamp(32px,5vw,72px);align-items:start}
+    @media(max-width:900px){.founder{grid-template-columns:1fr}}
+    .f-card{position:relative;aspect-ratio:4/5;background:var(--g1);border-radius:28px;overflow:hidden;position:sticky;top:96px}
+    @media(max-width:900px){.f-card{position:relative;top:0;aspect-ratio:4/3}}
+    .f-big{position:absolute;width:78%;left:11%;top:12%;color:var(--g3)}
+    .f-tag{position:absolute;left:20px;bottom:20px;background:var(--white);border-radius:14px;padding:12px 16px}
+    .f-tag b{display:block;font-size:15px}
+    .f-tag span{font-size:13px;color:var(--g4)}
+    .founder .lead+.lead{margin-top:14px}
+    .f-quote{margin:28px 0 6px;padding-left:20px;border-left:4px solid var(--gold);font-size:clamp(24px,2.6vw,32px);font-weight:800;letter-spacing:-.02em;line-height:1.15}
+    .f-quote cite{display:block;font-style:normal;font-size:14px;font-weight:500;color:var(--g4);margin-top:10px;letter-spacing:0}
   </style>
 </head>
 <body>
@@ -303,6 +323,7 @@
         <a href="#how">How it works</a>
         <a href="#events">Events</a>
         <a href="#employers">For employers</a>
+        <a href="#founder">About</a>
         <a href="#faq">FAQ</a>
       </div>
       <a class="btn btn-dark nav-cta" href="#join">Join the waitlist</a>
@@ -315,7 +336,7 @@
       <div class="rv">
         <span class="eyebrow"><span class="dot"></span>The professional network for what's next</span>
         <h1>Your next move, <em>not your last job.</em></h1>
-        <p class="sub">Tomorrows is an anonymous professional network built around your future. Share your skills, your experience and where you want to go. No names, no photos and no polished job histories. Then get matched with the opportunities, people and events that will take you there.</p>
+        <p class="sub">Tomorrows is a free, anonymous professional network built around your future. Share your skills, experience and ambitions, and get matched with the opportunities, people and events that will take you there.</p>
         <div class="hero-ctas">
           <a class="btn btn-dark" href="#join">Join the waitlist <svg class="t" viewBox="0 0 52.2 56"><use href="#t"/></svg></a>
           <a class="btn btn-ghost" href="#how">See how it works</a>
@@ -434,15 +455,33 @@
     </div>
   </section>
 
+  <section class="block" id="founder" style="padding-top:0">
+    <div class="wrap founder">
+      <div class="f-card rv" aria-hidden="true">
+        <svg class="t f-big" viewBox="0 0 52.2 56"><use href="#t"/></svg>
+        <div class="f-tag"><b>Lisa Romano</b><span>Founder, Tomorrows</span></div>
+      </div>
+      <div class="rv">
+        <div class="kicker"><svg class="t" viewBox="0 0 52.2 56"><use href="#t"/></svg>Why Tomorrows exists</div>
+        <h2>Hiring is broken. Lisa is fixing it.</h2>
+        <p class="lead">Lisa Romano is an award-winning product leader who has spent more than a decade building and coaching teams for some of Australia's biggest brands. She has led product management courses at General Assembly, and helped businesses hire the talent they need.</p>
+        <p class="lead">She has also seen recruitment get worse. Time-poor hiring managers rely on AI to sort an avalanche of applications. Career changers and multi-talented generalists get filtered out by keyword. And the people who'd thrive in a role are judged on where they've been, not where they're going.</p>
+        <blockquote class="f-quote">“Why do we need a bot to judge a human?”<cite>Lisa Romano</cite></blockquote>
+        <p class="lead">Tomorrows is her answer: a human-centred network that puts career change, candidate privacy and real potential first.</p>
+      </div>
+    </div>
+  </section>
+
   <section class="block" id="faq" style="padding-top:0">
     <div class="wrap faq-grid">
       <div class="rv">
         <div class="kicker"><svg class="t" viewBox="0 0 52.2 56"><use href="#t"/></svg>FAQ</div>
         <h2>Good questions.</h2>
-        <p class="lead">Anything else? Email <a href="mailto:rob@macademy.com.au">rob@macademy.com.au</a>.</p>
+        <p class="lead">Anything else? Email <a href="mailto:lisa.romano@thetomorrows.co">lisa.romano@thetomorrows.co</a>.</p>
       </div>
       <div class="faq rv">
-        <details open><summary>Is my profile really anonymous?</summary><p>Yes. Your Tomorrows profile shows your skills, your experience and where you want to go. It doesn't show your name, photo, age or the schools you went to. You decide if and when to reveal who you are to someone.</p></details>
+        <details open><summary>Is Tomorrows free?</summary><p>Yes. Tomorrows is free to join.</p></details>
+        <details><summary>Is my profile really anonymous?</summary><p>Yes. Your Tomorrows profile shows your skills, your experience and where you want to go. It doesn't show your name, photo, age or the schools you went to. You decide if and when to reveal who you are to someone.</p></details>
         <details><summary>How is this different from LinkedIn?</summary><p>LinkedIn is built around your past: titles, logos and a feed to perform for. Tomorrows is built around your next move. Matches are based on your skills and ambitions, not on who you know or how you look on paper.</p></details>
         <details><summary>What happens when an employer is interested?</summary><p>You'll talk anonymously first. If you both want to go further, you choose to reveal your identity and take it from there.</p></details>
         <details><summary>What are the events?</summary><p>Practical, expert-led sessions to help you prepare for your next career, such as interviewing better, negotiating a package or stepping up to leadership. The first events will be announced to the waitlist.</p></details>
