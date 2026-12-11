@@ -3,10 +3,10 @@
 <head>
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
-  <title>Tomorrows — Hire the expert, not the job title</title>
-  <meta name="description" content="Tomorrows connects ambitious businesses with senior, vetted specialists who work one or two days a week. LinkedIn is yesterday's news.">
-  <meta property="og:title" content="Tomorrows — Hire the expert, not the job title">
-  <meta property="og:description" content="Senior, vetted fractional specialists, one or two days a week. LinkedIn is yesterday's news.">
+  <title>Tomorrows — Your next move, not your last job</title>
+  <meta name="description" content="Tomorrows is the anonymous professional network built around your future. Share your skills, experience and ambitions, and get matched with what's next.">
+  <meta property="og:title" content="Tomorrows — Your next move, not your last job">
+  <meta property="og:description" content="The anonymous, future-focused professional network. LinkedIn is yesterday's news.">
   <meta name="theme-color" content="#ffffff">
   <link rel="icon" href="favicon.svg" type="image/svg+xml">
   <link rel="preconnect" href="https://fonts.googleapis.com">
@@ -195,6 +195,58 @@
     .rv{opacity:0;transform:translateY(16px);transition:opacity .7s ease,transform .7s ease}
     .rv.in{opacity:1;transform:none}
     @media(prefers-reduced-motion:reduce){.rv{opacity:1;transform:none;transition:none}html{scroll-behavior:auto}}
+  
+    /* Profile mockup */
+    .anon{width:48px;height:48px;border-radius:14px;background:var(--black);display:grid;place-items:center;color:var(--white);flex:none}
+    .anon .t{width:20px}
+    .prof-top{display:flex;gap:14px;align-items:center;margin-bottom:16px}
+    .prof-top b{display:block;font-size:15px}
+    .prof-top small{font-size:12px;color:var(--g4)}
+    .lock{margin-left:auto;font-size:11px;font-weight:700;padding:6px 10px;border-radius:999px;background:var(--g1);border:1px solid var(--g2);display:flex;gap:6px;align-items:center}
+    .lock::before{content:"";width:8px;height:8px;border-radius:50%;background:var(--avocado)}
+    .lbl{font-size:11px;font-weight:700;letter-spacing:.12em;text-transform:uppercase;color:var(--g4);margin:14px 0 8px}
+    .next{background:var(--g1);border-radius:14px;padding:14px;font-size:14px;font-weight:600;display:flex;gap:10px;align-items:flex-start}
+    .next .t{width:13px;flex:none;margin-top:4px;color:var(--tangerine)}
+    .mini{display:flex;gap:10px;align-items:center;padding:12px;border:1px solid var(--g2);border-radius:14px;margin-top:8px;font-size:13px}
+    .mini .sq{width:34px;height:34px;border-radius:10px;display:grid;place-items:center;flex:none}
+    .mini .sq .t{width:14px;color:#fff}
+    .mini b{display:block;font-size:13px}
+    .mini span{color:var(--g4);font-size:12px}
+    .mini em{margin-left:auto;font-style:normal;font-size:11px;font-weight:700;padding:5px 9px;border-radius:8px;background:var(--g1)}
+
+    /* Three steps */
+    .steps.three{grid-template-columns:repeat(3,1fr)}
+    @media(max-width:960px){.steps.three{grid-template-columns:1fr}}
+
+    /* Events */
+    .events{display:grid;grid-template-columns:repeat(3,1fr);gap:16px;margin-top:56px}
+    @media(max-width:960px){.events{grid-template-columns:repeat(2,1fr)}}
+    @media(max-width:600px){.events{grid-template-columns:1fr}}
+    .ev{border:1px solid var(--g2);border-radius:var(--radius);padding:26px 24px;display:flex;flex-direction:column;gap:12px;background:var(--white);transition:border-color .2s,transform .2s}
+    .ev:hover{border-color:var(--black);transform:translateY(-2px)}
+    .ev .top{display:flex;justify-content:space-between;align-items:center}
+    .ev .top .t{width:22px}
+    .ev .fmt{font-size:11px;font-weight:700;letter-spacing:.1em;text-transform:uppercase;color:var(--g4)}
+    .ev h3{font-size:20px;font-weight:700;letter-spacing:-.01em;line-height:1.25}
+    .ev p{font-size:15px;color:var(--ink-2);flex:1}
+    .ev .by{font-size:13px;font-weight:600;padding-top:12px;border-top:1px solid var(--g2)}
+    .ev.dark{background:var(--black);color:var(--white);border-color:var(--black)}
+    .ev.dark p{color:#c9c9c5}
+    .ev.dark .by{border-color:#333}
+    .ev.dark h3{font-size:24px}
+
+    /* Business panel */
+    .biz{display:grid;grid-template-columns:1fr 1fr;gap:clamp(32px,5vw,72px);align-items:center}
+    @media(max-width:900px){.biz{grid-template-columns:1fr}}
+    .panel{background:var(--g1);border-radius:28px;padding:28px}
+    .panel h4{font-size:15px;font-weight:700;margin-bottom:4px}
+    .panel small{font-size:12px;color:var(--g4)}
+    .bar{margin-top:16px}
+    .bar .row2{display:flex;justify-content:space-between;font-size:13px;font-weight:600;margin-bottom:6px}
+    .bar .track{height:10px;border-radius:999px;background:var(--white);overflow:hidden}
+    .bar .fill{height:100%;border-radius:999px}
+    .panel .note{margin-top:20px;font-size:12px;color:var(--g4);display:flex;gap:8px;align-items:center}
+    .panel .note .t{width:11px;color:var(--black)}
   </style>
 </head>
 <body>
@@ -203,15 +255,13 @@
     <symbol id="t" viewBox="0 0 52.2 56"><polygon fill="currentColor" points="30.02 24.98 48.33 3.41 25.49 16.92 0 16.92 3.5 .49 52.13 .44 40.78 55.63 23.75 55.7 30.02 24.98"/></symbol>
     <symbol id="logo" viewBox="0 0 550 56.49"><path fill="currentColor" d="M172.55,12.47l-8.65,43.18-15.72.07,8.76-43.07-14.58-.02c-1.45,2.84-2.36,5.54-3,8.64l-7.2,34.42-15.61.03,9.53-46.33c1.74-5.92,6.23-8.93,12.2-8.92l47.48.1c5.12.01,10.27,1.8,13.53,5.39,3.75,4.14,3.69,9.48,3.03,14.82l-6.99,34.89-15.64.02,6.97-34.69c.22-2-.06-4.38-1.11-5.77-1.27-1.69-3.56-2.57-5.76-2.62l-7.24-.15Z"/><path fill="currentColor" d="M453.42,19.17l-14.96,31.2c-2.63,5.48-8.64,6.5-14.93,5.71-3.59-.45-5.87-3.19-6.18-6.78l-4.29-48.73,15.04-.03,2.67,38.39,15.75-32.9c1.92-4.01,6.09-5.9,10.4-5.75,3.48-.07,6.46,1.6,7.91,4.85l3,33.95L485.29.65l15.62-.07-24.35,51.28c-1.83,3.86-7.41,4.27-11,4.54-3.99.15-8.49-1.79-8.92-5.99l-3.22-31.24Z"/><path fill="currentColor" d="M403.48,40.99c-5.5,13.47-17.32,15.49-30.61,15.44-13.34-.05-25.68-3.89-26.05-18.11-.18-6.87.98-13.71,3.21-20.25,2.87-8.42,9.31-14.82,18.14-16.66,8.07-1.69,16.4-1.89,24.37-.39,8.86,1.68,14.79,8.28,15.01,17.36.19,7.72-1.14,15.46-4.06,22.61ZM388.74,35.39c3.21-8.58,5-20.86-3.44-22.8-8.21-1.89-16.22,0-19.45,7.95-3.33,8.21-5.22,20.89,3.06,23.12,8.31,2.25,16.73.02,19.83-8.28Z"/><path fill="currentColor" d="M95.55,55.04c-8.86,2-17.86,1.87-26.28.05-8.54-1.84-13.91-8.65-13.97-17.3-.05-7.75,1.35-15.38,4.29-22.5,3.06-7.42,9.21-12.55,17.14-14.06s16.39-1.61,24.41-.11c8.67,1.63,14.49,8.12,14.81,17.06.3,8.2-1.33,16.68-4.79,24.23-2.92,6.39-8.49,11.01-15.61,12.62ZM97.47,34.79c1.58-4.49,2.31-9.22,2.4-14.03.07-3.83-2.24-7.08-5.94-8.11-7.63-2.11-16.51-.15-19.55,7.69-3.73,9.61-5.62,22.44,4.53,23.81,8.66,1.17,15.62-1.02,18.55-9.37Z"/><path fill="currentColor" d="M245.7,55.37c-8.38,1.55-16.83,1.42-24.68-.32-8.52-1.89-13.87-8.45-14.19-17.05-.29-7.69,1.19-15.33,4.13-22.54,3.1-7.59,9.83-12.95,17.93-14.36s16.49-1.61,24.44.18c8.64,1.95,14.21,8.8,14.19,17.69-.02,7.21-1.39,14.33-3.89,21.08-2.93,7.89-9.24,13.69-17.93,15.3ZM248.09,36.76c2.28-5.2,3.15-10.88,2.99-16.6-.1-3.5-2.18-6.37-5.55-7.4-7.92-2.41-16.84-.06-20.02,8.2-1.81,4.71-2.68,9.91-2.56,14.99.1,3.78,2.34,6.64,5.88,7.65,7.61,2.16,16.09.39,19.25-6.83Z"/><path fill="currentColor" d="M529.77,55.65l-37.05.1,2.11-11.81,30.2-.13c1.2,0,2.96-1.82,3.19-2.82.29-1.25-.82-3.35-2.26-3.91l-16.8-6.47c-2.82-1.09-6.6-2.97-8.02-5.83-3.07-6.17-1.58-14.07,2.71-19.18,3.08-3.66,7.61-4.76,12.21-5.07h33.92s-2.53,11.94-2.53,11.94h-29.11c-1.6.55-3.11,1.73-3.42,3.26-.23,1.12,1.43,2.88,2.85,3.41l17.18,6.36c7.64,2.83,11.11,9.09,9.47,16.94-1.49,7.11-6.34,13.19-14.67,13.21Z"/><polygon fill="currentColor" points="30.02 24.98 48.33 3.41 25.49 16.92 0 16.92 3.5 .49 52.13 .44 40.78 55.63 23.75 55.7 30.02 24.98"/><path fill="currentColor" d="M290.54,22.48l-6.93,33.2h-15.83s7.56-37.25,7.56-37.25c2.57-10.24,10.46-17.22,21.06-17.5l16.58-.44-2.45,12.11-7.1.08c-6.28.07-10.5,3.74-12.89,9.8Z"/><path fill="currentColor" d="M328.08,23.93l-6.72,31.72-15.8.07,7.73-37.1c2.59-9.77,9.69-16.53,19.9-17.54l17.58-.49-2.28,12.09-9.6.32c-5.74.19-8.97,5.48-10.81,10.94Z"/></symbol>
   </svg>
-
   <nav id="nav">
     <div class="wrap nav-in">
       <a href="#" class="nav-logo" aria-label="Tomorrows home"><svg class="logo" viewBox="0 0 550 56.49"><use href="#logo"/></svg></a>
       <div class="nav-links">
-        <a href="#why">Why Tomorrows</a>
         <a href="#how">How it works</a>
-        <a href="#plans">Plans</a>
-        <a href="#specialists">For specialists</a>
+        <a href="#anonymous">Anonymous by design</a>
+        <a href="#events">Events</a>
       </div>
       <a class="btn btn-dark nav-cta" href="#join">Join the waitlist</a>
     </div>
@@ -222,40 +272,34 @@
     <div class="wrap hero-grid">
       <div class="rv">
         <span class="eyebrow"><span class="dot"></span>The professional network for what's next</span>
-        <h1>Hire the expert, <em>not the job title.</em></h1>
-        <p class="sub">Tomorrows matches ambitious businesses with senior, vetted specialists who work one or two days a week. They don't come with feeds, endorsements or recruiter spam. You get the right person, starting from day one.</p>
+        <h1>Your next move, <em>not your last job.</em></h1>
+        <p class="sub">Tomorrows is an anonymous professional network built around your future. Share your skills, your experience and where you want to go. No names, no photos and no polished job histories. Then get matched with the opportunities, people and events that will take you there.</p>
         <div class="hero-ctas">
-          <a class="btn btn-dark" href="#join">Find your specialist <svg class="t" viewBox="0 0 52.2 56"><use href="#t"/></svg></a>
+          <a class="btn btn-dark" href="#join">Start your future profile <svg class="t" viewBox="0 0 52.2 56"><use href="#t"/></svg></a>
           <a class="btn btn-ghost" href="#how">See how it works</a>
         </div>
         <p class="hero-note">Launching in Australia. Early access is open now.</p>
       </div>
 
       <div class="rv" style="position:relative">
-        <div class="app" role="img" aria-label="Preview of the Tomorrows app showing a shortlist of fractional specialists">
-          <div class="app-bar"><i></i><i></i><i></i><span>app.thetomorrows.com.au</span></div>
+        <div class="app" role="img" aria-label="Preview of an anonymous Tomorrows profile with matched opportunities and an upcoming event">
+          <div class="app-bar"><i></i><i></i><i></i><span>thetomorrows.com.au/me</span></div>
           <div class="app-body">
-            <div class="app-head"><h4>Your shortlist</h4><small>Brief: Scale our product team</small></div>
-            <div class="brief"><span class="chip">2 days / week</span><span class="chip">Product</span><span class="chip">Sydney or remote</span><span class="chip">3 months</span></div>
-            <div class="card">
-              <div class="av" style="background:var(--tangerine)"><svg class="t" viewBox="0 0 52.2 56" style="color:#fff"><use href="#t"/></svg></div>
-              <div><b>Fractional Head of Product</b><span class="role">15 yrs · media, marketplaces</span><div class="meta"><span>2 days / wk</span><span>·</span><span>Starts Monday</span></div></div>
-              <span class="fit">96% fit</span>
+            <div class="prof-top">
+              <div class="anon"><svg class="t" viewBox="0 0 52.2 56"><use href="#t"/></svg></div>
+              <div><b>Member 4827</b><small>Sydney · 12 years' experience</small></div>
+              <span class="lock">Anonymous</span>
             </div>
-            <div class="card">
-              <div class="av" style="background:var(--teal)"><svg class="t" viewBox="0 0 52.2 56" style="color:#fff"><use href="#t"/></svg></div>
-              <div><b>Growth &amp; Data Strategist</b><span class="role">12 yrs · audience, analytics</span><div class="meta"><span>1 day / wk</span><span>·</span><span>Available now</span></div></div>
-              <span class="fit">92% fit</span>
-            </div>
-            <div class="card">
-              <div class="av" style="background:var(--avocado)"><svg class="t" viewBox="0 0 52.2 56" style="color:#fff"><use href="#t"/></svg></div>
-              <div><b>Product Delivery Coach</b><span class="role">10 yrs · OKRs, team rituals</span><div class="meta"><span>2 days / wk</span><span>·</span><span>From 1 Feb</span></div></div>
-              <span class="fit">89% fit</span>
-            </div>
-            <div class="app-foot"><span>3 vetted matches in 48 hrs</span><a class="btn btn-dark" href="#join">Book intros</a></div>
+            <div class="brief"><span class="chip">Product strategy</span><span class="chip">Data</span><span class="chip">Team leadership</span><span class="chip">Fintech</span></div>
+            <div class="lbl">Where I want to go</div>
+            <div class="next"><svg class="t" viewBox="0 0 52.2 56"><use href="#t"/></svg>Head of Product at a climate-tech scale-up, within 18 months</div>
+            <div class="lbl">Matched to your next move</div>
+            <div class="mini"><div class="sq" style="background:var(--teal)"><svg class="t" viewBox="0 0 52.2 56"><use href="#t"/></svg></div><div><b>3 roles that fit your direction</b><span>Shared on merit, not on name</span></div><em>New</em></div>
+            <div class="mini"><div class="sq" style="background:var(--gold)"><svg class="t" viewBox="0 0 52.2 56"><use href="#t"/></svg></div><div><b>Interview like a leader</b><span>Expert-led session · Thursday</span></div><em>Join</em></div>
+            <div class="mini"><div class="sq" style="background:var(--rose)"><svg class="t" viewBox="0 0 52.2 56"><use href="#t"/></svg></div><div><b>2 people who've made this move</b><span>Anonymous mentors</span></div><em>Connect</em></div>
           </div>
         </div>
-        <div class="float"><svg class="t" viewBox="0 0 52.2 56"><use href="#t"/></svg>Up to 40% less than a full-time hire</div>
+        <div class="float"><svg class="t" viewBox="0 0 52.2 56"><use href="#t"/></svg>You choose when to reveal who you are</div>
       </div>
     </div>
   </header>
@@ -272,35 +316,28 @@
     <div class="wrap">
       <div class="rv">
         <div class="kicker"><svg class="t" viewBox="0 0 52.2 56"><use href="#t"/></svg>Why Tomorrows</div>
-        <h2>Stop scrolling for talent. Start shipping with it.</h2>
-        <p class="lead">Old networks were built to collect connections. Tomorrows is built to get work done, with experts who can step in, lift your team and deliver results.</p>
+        <h2>Other networks look back. We look forward.</h2>
+        <p class="lead">Traditional profiles are a highlight reel of the past, polished and judged on names, faces and logos. Tomorrows focuses on what you can do and where you want to go next.</p>
       </div>
       <div class="compare">
         <div class="col old rv">
           <h3>Yesterday's network</h3>
           <ul>
-            <li>Endless feeds, humblebrags and cold InMail</li>
-            <li>Job titles that say little about real capability</li>
-            <li>Months of hiring for a full-time role you may not need</li>
-            <li>Recruiter fees, notice periods and onboarding drag</li>
+            <li>Built around what you've already done</li>
+            <li>Names, photos and schools that invite bias</li>
+            <li>Inflated titles and humblebrag posts</li>
+            <li>The same kind of job, again and again</li>
           </ul>
         </div>
         <div class="col new rv">
           <h3><svg class="t" viewBox="0 0 52.2 56"><use href="#t"/></svg>Tomorrows</h3>
           <ul>
-            <li>A curated shortlist of vetted specialists, matched to your brief</li>
-            <li>Profiles built on outcomes and projects, not titles</li>
-            <li>Senior expertise one or two days a week, scaled to what you need</li>
-            <li>Experts who start on day one and mentor your team as they go</li>
+            <li>Built around where you want to go next</li>
+            <li>Anonymous profiles judged on skills and experience</li>
+            <li>No feed to perform for, just honest ambitions</li>
+            <li>Matches that open doors you hadn't considered</li>
           </ul>
         </div>
-      </div>
-
-      <div class="stats">
-        <div class="stat s1 rv"><svg class="t" viewBox="0 0 52.2 56"><use href="#t"/></svg><strong>20–40%</strong><p>Typical cost savings compared with a full-time hire</p></div>
-        <div class="stat s2 rv"><svg class="t" viewBox="0 0 52.2 56"><use href="#t"/></svg><strong>1–2 days</strong><p>A week of focused, senior expertise on the work that matters</p></div>
-        <div class="stat s3 rv"><svg class="t" viewBox="0 0 52.2 56"><use href="#t"/></svg><strong>Day one</strong><p>Specialists start straight away, with no long ramp-up</p></div>
-        <div class="stat s4 rv"><svg class="t" viewBox="0 0 52.2 56"><use href="#t"/></svg><strong>Many teams</strong><p>Experience gained across many businesses, applied to yours</p></div>
       </div>
     </div>
   </section>
@@ -309,112 +346,60 @@
     <div class="wrap">
       <div class="rv">
         <div class="kicker"><svg class="t" viewBox="0 0 52.2 56"><use href="#t"/></svg>How it works</div>
-        <h2>Every business is unique. So is every match.</h2>
-        <p class="lead">We work with you to shape a process that fits your operation, then bring in the right people to make it happen.</p>
+        <h2>Three steps to what's next.</h2>
       </div>
-      <div class="steps">
-        <div class="step rv"><div class="num">01</div><h3><svg class="t" viewBox="0 0 52.2 56"><use href="#t"/></svg>Audit</h3><p>We review your team, capability and goals to find where specialist help will make the biggest difference.</p></div>
-        <div class="step rv"><div class="num">02</div><h3><svg class="t" viewBox="0 0 52.2 56"><use href="#t"/></svg>Collaborate</h3><p>Together we set clear objectives and key results, then match you with vetted specialists.</p></div>
-        <div class="step rv"><div class="num">03</div><h3><svg class="t" viewBox="0 0 52.2 56"><use href="#t"/></svg>Create</h3><p>Your specialists deliver: strategy, process and projects, shipped alongside your team.</p></div>
-        <div class="step rv"><div class="num">04</div><h3><svg class="t" viewBox="0 0 52.2 56"><use href="#t"/></svg>Coach</h3><p>We leave your people stronger, with the skills and rituals to keep growing.</p></div>
+      <div class="steps three">
+        <div class="step rv"><div class="num">01</div><h3><svg class="t" viewBox="0 0 52.2 56"><use href="#t"/></svg>Build your future profile</h3><p>Add your skills, your experience and the direction you want to take. Leave out your name, photo, age and old logos.</p></div>
+        <div class="step rv"><div class="num">02</div><h3><svg class="t" viewBox="0 0 52.2 56"><use href="#t"/></svg>Get matched forward</h3><p>We connect you with opportunities, mentors and people who are heading the same way, based on potential, not on your past.</p></div>
+        <div class="step rv"><div class="num">03</div><h3><svg class="t" viewBox="0 0 52.2 56"><use href="#t"/></svg>Reveal on your terms</h3><p>Talk anonymously first. You decide if and when to share who you are.</p></div>
       </div>
     </div>
   </section>
 
-  <section class="block" id="plans" style="padding-top:0">
+  <section class="block" id="anonymous" style="padding-top:0">
     <div class="wrap">
       <div class="rv">
-        <div class="kicker"><svg class="t" viewBox="0 0 52.2 56"><use href="#t"/></svg>Plans</div>
-        <h2>Choose the support that fits.</h2>
-        <p class="lead">Hand it over completely, work side by side, or bring in a whole project team on demand.</p>
+        <div class="kicker"><svg class="t" viewBox="0 0 52.2 56"><use href="#t"/></svg>Anonymous by design</div>
+        <h2>Judged on what you can do, not who you are.</h2>
+        <p class="lead">Bias creeps in when names, faces and pedigrees come first. On Tomorrows, they don't appear at all.</p>
       </div>
-      <div class="plans">
-        <div class="plan rv">
-          <span class="tag">Do it for me</span>
-          <h3>Product Development</h3>
-          <p class="desc">A complete reset of how your team builds and ships.</p>
-          <div class="price">$6,000 <small>+ GST</small></div>
-          <ul>
-            <li><svg class="t" viewBox="0 0 52.2 56"><use href="#t"/></svg>Team and business audit</li>
-            <li><svg class="t" viewBox="0 0 52.2 56"><use href="#t"/></svg>Competency and skills mapping</li>
-            <li><svg class="t" viewBox="0 0 52.2 56"><use href="#t"/></svg>Operational strategy</li>
-            <li><svg class="t" viewBox="0 0 52.2 56"><use href="#t"/></svg>Culture and behaviours workshop</li>
-            <li><svg class="t" viewBox="0 0 52.2 56"><use href="#t"/></svg>A new product development process</li>
-          </ul>
-          <a class="btn btn-ghost" href="#join">Get started</a>
-        </div>
-        <div class="plan feat rv">
-          <span class="badge">Most flexible</span>
-          <span class="tag">Do it with me</span>
-          <h3>Growth Mapping</h3>
-          <p class="desc">Senior product management, embedded in your team.</p>
-          <div class="price">$1,200 <small>+ GST / day</small></div>
-          <ul>
-            <li><svg class="t" viewBox="0 0 52.2 56"><use href="#t"/></svg>Product management support by the day</li>
-            <li><svg class="t" viewBox="0 0 52.2 56"><use href="#t"/></svg>Objectives and key results that cascade</li>
-            <li><svg class="t" viewBox="0 0 52.2 56"><use href="#t"/></svg>Coaching for your product team</li>
-            <li><svg class="t" viewBox="0 0 52.2 56"><use href="#t"/></svg>Scale up or down as you go</li>
-          </ul>
-          <a class="btn btn-light" href="#join">Book a specialist</a>
-        </div>
-        <div class="plan rv">
-          <span class="tag">Help me do it</span>
-          <h3>Projects</h3>
-          <p class="desc">Vetted teams for end-to-end delivery or on-demand talent.</p>
-          <div class="price">Let's talk</div>
-          <ul>
-            <li><svg class="t" viewBox="0 0 52.2 56"><use href="#t"/></svg>Senior, experienced project teams</li>
-            <li><svg class="t" viewBox="0 0 52.2 56"><use href="#t"/></svg>End-to-end project delivery</li>
-            <li><svg class="t" viewBox="0 0 52.2 56"><use href="#t"/></svg>On-demand specialists to support your team</li>
-          </ul>
-          <a class="btn btn-ghost" href="#join">Talk to us</a>
-        </div>
+      <div class="stats">
+        <div class="stat s1 rv"><svg class="t" viewBox="0 0 52.2 56"><use href="#t"/></svg><strong>No names</strong><p>No photos, ages or schools on your profile</p></div>
+        <div class="stat s2 rv"><svg class="t" viewBox="0 0 52.2 56"><use href="#t"/></svg><strong>Skills first</strong><p>What you can do matters more than your title</p></div>
+        <div class="stat s3 rv"><svg class="t" viewBox="0 0 52.2 56"><use href="#t"/></svg><strong>Future focus</strong><p>Your goals drive every match</p></div>
+        <div class="stat s4 rv"><svg class="t" viewBox="0 0 52.2 56"><use href="#t"/></svg><strong>Your call</strong><p>You choose who sees the real you, and when</p></div>
       </div>
-      <p class="fine rv">All prices in Australian dollars.</p>
     </div>
   </section>
 
-  <section class="block" id="specialists" style="padding-top:0">
-    <div class="wrap spec">
-      <div class="spec-art rv" aria-hidden="true">
-        <div class="grid">
-          <svg class="t" viewBox="0 0 52.2 56" style="color:var(--black)"><use href="#t"/></svg>
-          <svg class="t" viewBox="0 0 52.2 56" style="color:var(--tangerine)"><use href="#t"/></svg>
-          <svg class="t" viewBox="0 0 52.2 56" style="color:var(--g3)"><use href="#t"/></svg>
-          <svg class="t" viewBox="0 0 52.2 56" style="color:var(--gold)"><use href="#t"/></svg>
-          <svg class="t" viewBox="0 0 52.2 56" style="color:var(--g3)"><use href="#t"/></svg>
-          <svg class="t" viewBox="0 0 52.2 56" style="color:var(--avocado)"><use href="#t"/></svg>
-          <svg class="t" viewBox="0 0 52.2 56" style="color:var(--black)"><use href="#t"/></svg>
-          <svg class="t" viewBox="0 0 52.2 56" style="color:var(--g3)"><use href="#t"/></svg>
-          <svg class="t" viewBox="0 0 52.2 56" style="color:var(--teal)"><use href="#t"/></svg>
-          <svg class="t" viewBox="0 0 52.2 56" style="color:var(--g3)"><use href="#t"/></svg>
-          <svg class="t" viewBox="0 0 52.2 56" style="color:var(--rose)"><use href="#t"/></svg>
-          <svg class="t" viewBox="0 0 52.2 56" style="color:var(--black)"><use href="#t"/></svg>
-        </div>
-      </div>
+  <section class="block" id="events" style="padding-top:0">
+    <div class="wrap">
       <div class="rv">
-        <div class="kicker"><svg class="t" viewBox="0 0 52.2 56"><use href="#t"/></svg>For specialists</div>
-        <h2>Do your best work, not just your 40 hours.</h2>
-        <p class="lead">Many experienced people are bored in full-time roles. Tomorrows lets you focus on the task, not the job title, across a portfolio of businesses that value what you know.</p>
-        <ul>
-          <li><svg class="t" viewBox="0 0 52.2 56" style="color:var(--tangerine)"><use href="#t"/></svg>Get matched on outcomes, not keywords</li>
-          <li><svg class="t" viewBox="0 0 52.2 56" style="color:var(--gold)"><use href="#t"/></svg>Choose one or two days a week with each client</li>
-          <li><svg class="t" viewBox="0 0 52.2 56" style="color:var(--avocado)"><use href="#t"/></svg>Build experience faster across different teams</li>
-          <li><svg class="t" viewBox="0 0 52.2 56" style="color:var(--teal)"><use href="#t"/></svg>Mentor teams and leave a lasting impact</li>
-        </ul>
-        <div class="hero-ctas"><a class="btn btn-dark" href="mailto:rob@macademy.com.au?subject=Tomorrows%20specialist%20application">Apply as a specialist</a></div>
+        <div class="kicker"><svg class="t" viewBox="0 0 52.2 56"><use href="#t"/></svg>Events</div>
+        <h2>Get ready for your next career.</h2>
+        <p class="lead">Practical sessions led by experts, to help you prepare for the move you want to make.</p>
+      </div>
+      <div class="events">
+        <div class="ev dark rv"><div class="top"><span class="fmt" style="color:#a9a9a5">Workshop</span><svg class="t" viewBox="0 0 52.2 56" style="color:var(--gold)"><use href="#t"/></svg></div><h3>Interview better</h3><p>Tell your story with confidence, answer the hard questions and leave a lasting impression.</p><span class="by">Facilitated by hiring experts</span></div>
+        <div class="ev rv"><div class="top"><span class="fmt">Masterclass</span><svg class="t" viewBox="0 0 52.2 56" style="color:var(--tangerine)"><use href="#t"/></svg></div><h3>Make the career pivot</h3><p>Map your transferable skills and plan a move into a new field or industry.</p><span class="by">Facilitated by career coaches</span></div>
+        <div class="ev rv"><div class="top"><span class="fmt">Workshop</span><svg class="t" viewBox="0 0 52.2 56" style="color:var(--avocado)"><use href="#t"/></svg></div><h3>Negotiate your next package</h3><p>Know your worth and how to ask for it, from salary to flexibility.</p><span class="by">Facilitated by industry experts</span></div>
+        <div class="ev rv"><div class="top"><span class="fmt">Session</span><svg class="t" viewBox="0 0 52.2 56" style="color:var(--teal)"><use href="#t"/></svg></div><h3>Step up to leadership</h3><p>Prepare for your first leadership role and the shift from doing to leading.</p><span class="by">Facilitated by senior leaders</span></div>
+        <div class="ev rv"><div class="top"><span class="fmt">Session</span><svg class="t" viewBox="0 0 52.2 56" style="color:var(--rose)"><use href="#t"/></svg></div><h3>Future-proof your skills</h3><p>See which skills are rising in your field and how to build them.</p><span class="by">Facilitated by specialists</span></div>
+        <div class="ev rv"><div class="top"><span class="fmt">Meet-up</span><svg class="t" viewBox="0 0 52.2 56" style="color:var(--black)"><use href="#t"/></svg></div><h3>Next-move meet-ups</h3><p>Meet people heading in the same direction and learn from those who've already made the move.</p><span class="by">Hosted by Tomorrows</span></div>
       </div>
     </div>
   </section>
+
+  
 
   <div class="wrap" id="join">
     <div class="cta rv">
       <div class="kicker" style="color:#a9a9a5"><svg class="t" viewBox="0 0 52.2 56" style="color:var(--gold)"><use href="#t"/></svg>Early access</div>
-      <h2>Tomorrow's team starts today.</h2>
-      <p>Join the waitlist to be one of the first businesses matched when Tomorrows launches.</p>
+      <h2>Tomorrow starts today.</h2>
+      <p>Join the waitlist to be one of the first to build your future profile when Tomorrows launches.</p>
       <div class="hero-ctas">
         <a class="btn btn-light" href="mailto:rob@macademy.com.au?subject=Tomorrows%20waitlist">Join the waitlist <svg class="t" viewBox="0 0 52.2 56"><use href="#t"/></svg></a>
-        <a class="btn btn-ghost" style="background:transparent;color:#fff;border-color:#444" href="mailto:rob@macademy.com.au?subject=Tomorrows%20enquiry">Talk to the team</a>
+        <a class="btn btn-ghost" style="background:transparent;color:#fff;border-color:#444" href="mailto:rob@macademy.com.au?subject=Tomorrows%20events">Host or join an event</a>
       </div>
       <div class="row" aria-hidden="true">
         <svg class="t" viewBox="0 0 52.2 56" style="color:var(--tangerine)"><use href="#t"/></svg>
@@ -430,8 +415,8 @@
     <div class="wrap foot">
       <svg class="logo" viewBox="0 0 550 56.49" aria-label="Tomorrows"><use href="#logo"/></svg>
       <nav aria-label="Footer">
-        <a href="#why">Why Tomorrows</a>
-        <a href="#plans">Plans</a>
+        <a href="#how">How it works</a>
+        <a href="#events">Events</a>
         <a href="mailto:rob@macademy.com.au">rob@macademy.com.au</a>
       </nav>
       <span>&copy; <span id="y">2026</span> Tomorrows</span>
