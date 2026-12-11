@@ -532,6 +532,11 @@
     .ph-metrics small{font-size:10.5px;color:var(--muted);line-height:1.25;display:block;margin-top:2px}
     .lv-tag{display:inline-block;font-size:11px;font-weight:700;padding:3px 8px;border-radius:999px;background:var(--paper);color:var(--ink);margin-right:4px}
     .lv-tag.up{background:#dde5eb}
+
+    .signup .field textarea{width:100%;font:inherit;font-size:15px;padding:12px 16px;border-radius:12px;border:1px solid #3d352e;background:var(--ink);color:#fff;resize:vertical;box-sizing:border-box}
+    .signup .field textarea:focus{outline:none;border-color:var(--gold)}
+    .optin{display:flex;gap:12px;align-items:flex-start;cursor:pointer;font-size:13.5px;line-height:1.45;color:#e9e2d6}
+    .optin input{width:20px;height:20px;flex:none;margin-top:1px;accent-color:var(--gold)}
   </style>
 </head>
 <body>
@@ -761,7 +766,7 @@
       <div class="rv">
         <div class="kicker"><svg class="t" viewBox="-1.6 -1.6 55.4 59.2"><use href="#t"/></svg>FAQ</div>
         <h2>Good questions.</h2>
-        <p class="lead">Anything else? Email <a href="mailto:lisa.romano@thetomorrows.co">lisa.romano@thetomorrows.co</a>.</p>
+        <p class="lead">Anything else? <a href="#join" data-role="question">Send us a question</a> and we'll get back to you.</p>
       </div>
       <div class="faq rv">
         <details open><summary>Is Tomorrows free?</summary><p>Yes. Tomorrows is free to join.</p></details>
@@ -792,21 +797,24 @@
           </div>
         </div>
         <form class="signup" action="https://formsubmit.co/rob@macademy.com.au" method="POST">
-          <input type="hidden" name="_subject" value="New Tomorrows waitlist sign-up">
+          <input type="hidden" name="_subject" value="New Tomorrows form submission">
           <input type="hidden" name="_next" value="https://thetomorrows.com.au/thanks.html">
           <input type="hidden" name="_template" value="table">
           <input type="hidden" name="_captcha" value="false">
-          <input type="hidden" name="_autoresponse" value="Thanks for joining the Tomorrows waitlist. You'll be among the first to build your future profile when we launch, and the first to hear about Hire Beings: career prep, led by humans. Know someone ready for their next move? Send them to thetomorrows.com.au. Lisa Romano, Founder, Tomorrows">
+          <input type="hidden" name="_autoresponse" value="Thanks for getting in touch with Tomorrows. We've received your details. If you asked a question, we'll reply soon. If you opted in to email updates, you'll be among the first to hear about our launch and Hire Beings events. Lisa Romano, Founder, Tomorrows">
           <input type="text" name="_honey" style="display:none" tabindex="-1" autocomplete="off">
           <fieldset>
             <legend>I'm…</legend>
             <label><input type="radio" name="I am" value="Looking for my next move" checked><span>Looking for my next move</span></label>
             <label><input type="radio" name="I am" value="Hiring" id="role-employer"><span>Hiring</span></label>
             <label><input type="radio" name="I am" value="An expert who'd like to run events"><span>An expert who'd like to run events</span></label>
+            <label><input type="radio" name="I am" value="Someone with a question" id="role-question"><span>Someone with a question</span></label>
           </fieldset>
           <label class="field"><span>Email</span><input type="email" name="email" required placeholder="you@example.com" autocomplete="email"></label>
-          <button class="btn btn-light" type="submit">Join the waitlist <svg class="t" viewBox="-1.6 -1.6 55.4 59.2"><use href="#t"/></svg></button>
-          <small>We'll only use your email to tell you about Tomorrows. <a href="privacy.html">Privacy notice</a></small>
+          <label class="field"><span>Message (optional)</span><textarea name="message" rows="3" placeholder="Anything you'd like to tell or ask us"></textarea></label>
+          <label class="optin"><input type="checkbox" name="Email updates" value="Yes, opted in"><span>Yes, send me emails about the Tomorrows launch, early access and Hire Beings events. I can unsubscribe at any time.</span></label>
+          <button class="btn btn-light" type="submit">Send <svg class="t" viewBox="-1.6 -1.6 55.4 59.2"><use href="#t"/></svg></button>
+          <small>We'll only add you to our email list if you tick the box. <a href="privacy.html">Privacy notice</a></small>
         </form>
       </div>
     </div>
@@ -835,7 +843,7 @@
       const io = new IntersectionObserver(es => es.forEach(e => { if (e.isIntersecting) { e.target.classList.add('in'); io.unobserve(e.target); } }), {threshold:.12});
       els.forEach(el => io.observe(el));
     } else { els.forEach(el => el.classList.add('in')); }
-    document.querySelectorAll('[data-role="employer"]').forEach(a => a.addEventListener('click', () => { document.getElementById('role-employer').checked = true; }));
+    document.querySelectorAll('[data-role]').forEach(a => a.addEventListener('click', () => { const r = document.getElementById('role-' + a.dataset.role); if (r) r.checked = true; }));
   </script>
 </body>
 </html>
