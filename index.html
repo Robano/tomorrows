@@ -844,13 +844,12 @@
             <svg class="t" viewBox="-1.6 -1.6 55.4 59.2" style="color:var(--rose)"><use href="#t"/></svg>
           </div>
         </div>
-        <form class="signup" action="https://formsubmit.co/0e5d3d943d641909f2391ef932c9d588" method="POST">
-          <input type="hidden" name="_subject" value="New Tomorrows form submission">
-          <input type="hidden" name="_next" value="https://thetomorrows.com.au/thanks.html">
-          <input type="hidden" name="_template" value="table">
-          <input type="hidden" name="_captcha" value="false">
-          <input type="hidden" name="_autoresponse" value="Thanks for getting in touch with Tomorrows. We've received your details. If you asked a question, we'll reply soon. If you opted in to email updates, you'll be among the first to hear about our launch and Hire Beings events. Lisa Romano, Founder, Tomorrows">
-          <input type="text" name="_honey" style="display:none" tabindex="-1" autocomplete="off">
+        <form class="signup" action="https://api.web3forms.com/submit" method="POST">
+          <input type="hidden" name="access_key" value="551f2ef5-6d68-4d14-b806-12025b8aa784">
+          <input type="hidden" name="subject" value="New Tomorrows form submission">
+          <input type="hidden" name="from_name" value="Tomorrows website">
+          <input type="hidden" name="redirect" value="https://thetomorrows.com.au/thanks.html">
+          <input type="checkbox" name="botcheck" class="hp" style="display:none" tabindex="-1" autocomplete="off">
           <fieldset>
             <legend>I'm…</legend>
             <label><input type="radio" name="I am" value="Looking for my next move" checked><span>Looking for my next move</span></label>
@@ -895,17 +894,18 @@
     const form = document.querySelector('.signup');
     if (form && window.fetch) form.addEventListener('submit', async e => {
       e.preventDefault();
-      if (form.querySelector('[name=_honey]').value) return;
+      if (form.querySelector('[name=botcheck]').checked) return;
       const btn = form.querySelector('button[type=submit]'), label = btn.firstChild;
       const old = form.querySelector('.form-error'); if (old) old.remove();
       btn.disabled = true; btn.classList.add('sending'); label.textContent = 'Sending… ';
       const optedIn = form.querySelector('.optin input').checked;
       try {
         const ctl = new AbortController(), timer = setTimeout(() => ctl.abort(), 20000);
-        const r = await fetch(form.action.replace('formsubmit.co/', 'formsubmit.co/ajax/'), {method:'POST', headers:{Accept:'application/json'}, body:new FormData(form), signal:ctl.signal});
+        const fd = new FormData(form); fd.delete('redirect');
+        const r = await fetch(form.action, {method:'POST', headers:{Accept:'application/json'}, body:fd, signal:ctl.signal});
         clearTimeout(timer);
         const d = await r.json().catch(() => ({}));
-        if (!r.ok || d.success === false || d.success === 'false') throw 0;
+        if (!r.ok || d.success !== true) throw 0;
         const sent = document.createElement('div');
         sent.className = 'sent'; sent.setAttribute('role','status'); sent.tabIndex = -1;
         sent.innerHTML = '<svg class="t" viewBox="-1.6 -1.6 55.4 59.2" aria-hidden="true"><use href="#t"/></svg><h3>Thanks, we\'ve got it.</h3><p>' +
