@@ -398,6 +398,140 @@
     .btn-ghost{background:transparent;border-color:var(--g3)}
     .btn-dark{background:var(--ink)}
     .lock{background:var(--paper);border-color:var(--line)}
+
+    /* ===== Fresh refinement ===== */
+    h1{font-weight:700;letter-spacing:-.035em;line-height:1.04}
+    h2{font-weight:700;letter-spacing:-.03em;line-height:1.08;font-size:clamp(30px,3.8vw,48px)}
+    .lead,.hero p.sub{color:#4a4037}
+    .hero p.sub{font-size:clamp(17px,1.4vw,19px);max-width:36ch}
+    section.block{padding:clamp(88px,11vw,150px) 0}
+    .kicker{font-weight:600;letter-spacing:.16em}
+    .btn{padding:13px 22px;font-weight:600}
+    .eyebrow{font-weight:500}
+    /* calmer hero card */
+    .app{transform:rotate(-1.5deg);box-shadow:0 24px 50px -34px rgba(60,40,20,.35)}
+    .float{transform:rotate(2deg)}
+    .rainbow{opacity:.95}
+    /* one consistent shape language */
+    .col,.step,.stat,.ev,.emp,.cta,.panel{border-radius:28px}
+    .step,.ev,.ev:nth-child(odd),.ev:nth-child(even){transform:none}
+    .step:nth-child(1),.step:nth-child(3){transform:none}
+    .ev.c1,.ev.c4,.ev.c3,.ev.c6{border-radius:28px;padding:26px 24px}
+    /* steps: open, no boxes */
+    .step{background:transparent;border-top:2px solid var(--ink);border-radius:0;padding:26px 4px 0}
+    .step .num{font-size:15px;font-weight:700;letter-spacing:.1em;color:var(--muted)}
+    .step h3{margin-top:18px;font-size:22px}
+    /* compare: lighter */
+    .col{padding:34px}
+    .col.old{background:transparent;border:1.5px solid var(--line)}
+    /* Hire Beings: soft tints, colour as accent */
+    .ev{border:0;color:var(--ink)!important}
+    .ev p{color:#4a4037!important}
+    .ev .fmt{color:var(--muted)!important}
+    .ev .by{border-top-color:rgba(27,23,20,.12)!important}
+    .ev h3{font-size:21px}
+    .ev .top .t{width:26px}
+    .ev.c1{background:#fbe1d4}.ev.c1 .top .t{color:var(--tangerine)!important}
+    .ev.c2{background:#f9ecc7}.ev.c2 .top .t{color:#c9931a!important}
+    .ev.c3{background:#e8ebcf}.ev.c3 .top .t{color:var(--avocado)!important}
+    .ev.c4{background:#d6e8e8}.ev.c4 .top .t{color:var(--teal)!important}
+    .ev.c5{background:#f7dfe5}.ev.c5 .top .t{color:#c76a80!important}
+    .ev.c6{background:var(--white)}.ev.c6 .top .t{color:var(--ink)!important}
+    .ev:hover{transform:translateY(-3px)}
+    /* employers: tinted, not a heavy block */
+    .emp{background:#d6e8e8;color:var(--ink)}
+    .emp p,.emp li span{color:#3c4a4a}
+    .emp li{background:rgba(255,255,255,.6)}
+    .emp .kicker{color:#2c5f63!important}
+    .emp h2{color:var(--ink)}
+    .emp .btn-light{background:var(--ink);color:var(--white)}
+    .emp li .t[style*="--gold"]{color:#c9931a!important}
+    .emp li .t[style*="--white"]{color:var(--teal)!important}
+    .emp li .t[style*="--rose"]{color:#c76a80!important}
+    /* founder photo: gentler arch */
+    .f-card{border-radius:240px 240px 28px 28px}
+    /* stripes: finer */
+    .stripes svg{height:60px}
+
+    /* slimmer quote band */
+    .quote{padding:clamp(44px,5.5vw,68px) 0}
+    .quote blockquote{font-size:clamp(26px,3.2vw,40px);font-weight:700;max-width:none;letter-spacing:-.025em}
+    .quote cite{margin-top:12px;font-size:14px}
+    .quote .bg-t{width:min(26vw,300px);right:4vw;bottom:-70px}
+
+    /* Straight lines only; the T is the device */
+    .app,.float,.step,.ev,.ev:nth-child(odd),.ev:nth-child(even),.step:nth-child(1),.step:nth-child(3){transform:none!important}
+    .ev:hover{transform:translateY(-3px)!important}
+    .float{left:24px;top:-22px}
+    h1 em{background:none;padding-bottom:0}
+    .rainbow{display:none}
+    .hero .bg-t{display:block;color:var(--gold);width:min(44vw,560px);right:-3vw;top:auto;bottom:-24px;opacity:1}
+    @media(max-width:960px){.hero .bg-t{display:none}}
+
+    /* Founder: magazine feature */
+    .f-stage{margin:0;position:sticky;top:96px}
+    @media(max-width:900px){.f-stage{position:relative;top:0}}
+    .f-art{position:relative;aspect-ratio:4/5;overflow:hidden;border-bottom:2px solid var(--ink)}
+    .f-back{position:absolute;width:88%;left:6%;top:7%;color:var(--tangerine)}
+    .f-cut{position:absolute;bottom:0;left:50%;transform:translateX(-46%);height:96%;width:auto;max-width:none}
+    .f-cap{display:flex;justify-content:space-between;align-items:baseline;padding-top:12px;font-size:14px}
+    .f-cap b{font-weight:700}
+    .f-cap span{color:var(--muted)}
+    .founder .lead:first-of-type::first-letter{float:left;font-size:4.4em;line-height:.82;font-weight:800;margin:6px 12px 0 0;color:var(--tangerine)}
+    .f-quote{border-left:0;padding-left:0;border-top:2px solid var(--ink);border-bottom:2px solid var(--ink);padding:22px 0;margin:32px 0}
+
+    /* Inside Tomorrows: phone spread */
+    .inside-head{max-width:640px}
+    .phones{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:clamp(20px,3vw,40px);margin-top:56px;align-items:start}
+    @media(max-width:960px){.phones{grid-template-columns:1fr;max-width:340px;margin-left:auto;margin-right:auto}}
+    .ph-item{margin:0}
+    .phone{background:var(--white);border:2px solid var(--ink);border-radius:40px;padding:22px 18px 24px;min-height:560px;display:flex;flex-direction:column;gap:10px;font-size:13px}
+    .ph-item:nth-child(2) .phone{margin-top:48px}
+    @media(max-width:960px){.ph-item:nth-child(2) .phone{margin-top:0}}
+    .ph-top{display:flex;justify-content:space-between;align-items:center;margin-bottom:6px}
+    .ph-title{font-weight:800;font-size:18px;letter-spacing:-.02em}
+    .ph-pill{font-size:11px;font-weight:700;padding:5px 10px;border-radius:999px;background:var(--paper);border:1px solid var(--line)}
+    .ph-id,.ph-row,.ph-mini{display:flex;gap:10px;align-items:center}
+    .ph-id b,.ph-row b,.ph-mini b{display:block;font-size:13.5px}
+    .ph-id small,.ph-row small,.ph-mini small{color:var(--muted);font-size:11.5px}
+    .ph-av{width:34px;height:34px;border-radius:50%;display:grid;place-items:center;flex:none;color:#fff}
+    .ph-av .t{width:14px}
+    .ph-av[style*="--ink"]{background:var(--ink)!important}
+    .ph-lbl{font-size:10.5px;font-weight:700;letter-spacing:.12em;text-transform:uppercase;color:var(--muted);margin-top:8px}
+    .ph-big{font-size:19px;font-weight:800;letter-spacing:-.02em;line-height:1.2}
+    .ph-tags{display:flex;flex-wrap:wrap;gap:6px}
+    .tg{font-size:11.5px;font-weight:600;padding:5px 10px;border-radius:999px}
+    .tg.t1{background:#fbe1d4}.tg.t2{background:#f9ecc7}.tg.t3{background:#e8ebcf}.tg.t4{background:#d6e8e8}
+    .ph-list{list-style:none;display:grid;gap:6px}
+    .ph-list li{padding:8px 12px;border-radius:12px;background:var(--paper)}
+    .ph-btn{display:inline-flex;justify-content:center;margin-top:auto;padding:11px 14px;border-radius:999px;background:var(--ink);color:var(--white);font-weight:600;font-size:13px}
+    .ph-btn.sm{margin-top:0;padding:7px 12px;font-size:12px}
+    .ph-btn.ghost{background:transparent;color:var(--ink);border:1.5px solid var(--g3)}
+    .ph-card{border:1.5px solid var(--line);border-radius:18px;padding:12px;display:grid;gap:8px}
+    .ph-card p{color:#4a4037;font-size:12.5px}
+    .ph-card.soft{background:var(--paper);border-color:var(--paper)}
+    .ph-event{background:#fbe1d4;border-radius:22px;padding:16px;display:grid;gap:6px}
+    .ph-event b{font-size:20px;letter-spacing:-.02em}
+    .ph-event p{color:#4a4037;font-size:12.5px}
+    .ph-event small{color:var(--muted);font-size:11.5px}
+    .ph-event .ph-btn{margin-top:6px}
+    .ph-kick{font-size:10.5px;font-weight:700;letter-spacing:.12em;text-transform:uppercase;color:var(--muted)}
+    .ph-mini{padding:8px 0;border-bottom:1px solid var(--line)}
+    .ph-item figcaption{margin-top:18px;padding-top:12px;border-top:2px solid var(--ink);font-size:15px;color:#4a4037;line-height:1.5}
+    .ph-item figcaption b{color:var(--ink);margin-right:8px}
+
+    .ph-level{display:grid;gap:8px}
+    .lv{display:grid;grid-template-columns:repeat(7,1fr);gap:4px}
+    .lv i{height:10px;border-radius:999px;background:var(--line)}
+    .lv i.on{background:var(--tangerine)}
+    .ph-level span{font-size:12.5px;color:#4a4037}
+    .ph-level span b{color:var(--ink)}
+    .ph-metrics{display:grid;grid-template-columns:repeat(3,1fr);gap:6px}
+    .ph-metrics div{background:var(--paper);border-radius:14px;padding:10px 8px}
+    .ph-metrics b{display:block;font-size:16px;letter-spacing:-.02em}
+    .ph-metrics small{font-size:10.5px;color:var(--muted);line-height:1.25;display:block;margin-top:2px}
+    .lv-tag{display:inline-block;font-size:11px;font-weight:700;padding:3px 8px;border-radius:999px;background:var(--paper);color:var(--ink);margin-right:4px}
+    .lv-tag.up{background:#fbe1d4}
   </style>
 </head>
 <body>
@@ -421,7 +555,7 @@
   </nav>
 
   <header class="hero">
-    <svg class="rainbow" viewBox="0 100 600 300" aria-hidden="true"><path d="M20 400a280 280 0 0 1 560 0" fill="none" stroke="var(--tangerine)" stroke-width="34"/><path d="M54 400a246 246 0 0 1 492 0" fill="none" stroke="var(--gold)" stroke-width="34"/><path d="M88 400a212 212 0 0 1 424 0" fill="none" stroke="var(--avocado)" stroke-width="34"/><path d="M122 400a178 178 0 0 1 356 0" fill="none" stroke="var(--teal)" stroke-width="34"/><path d="M156 400a144 144 0 0 1 288 0" fill="none" stroke="var(--rose)" stroke-width="34"/></svg>
+    <svg class="rainbow" viewBox="0 100 600 300" aria-hidden="true"><path d="M20 400a280 280 0 0 1 560 0" fill="none" stroke="var(--tangerine)" stroke-width="22"/><path d="M54 400a246 246 0 0 1 492 0" fill="none" stroke="var(--gold)" stroke-width="22"/><path d="M88 400a212 212 0 0 1 424 0" fill="none" stroke="var(--avocado)" stroke-width="22"/><path d="M122 400a178 178 0 0 1 356 0" fill="none" stroke="var(--teal)" stroke-width="22"/><path d="M156 400a144 144 0 0 1 288 0" fill="none" stroke="var(--rose)" stroke-width="22"/></svg>
     <svg class="bg-t t" viewBox="-1.6 -1.6 55.4 59.2" aria-hidden="true"><use href="#t"/></svg>
     <div class="wrap hero-grid">
       <div class="rv">
@@ -465,7 +599,7 @@
       <cite>Lisa Romano, Founder, Tomorrows</cite>
     </div>
   </section>
-  <div class="stripes" aria-hidden="true"><svg viewBox="0 -2 1440 92" preserveAspectRatio="none"><path d="M0 10 C 240 -10, 480 30, 720 10 S 1200 -10, 1440 10" fill="none" stroke="var(--tangerine)" stroke-width="17"/><path d="M0 26 C 240 6, 480 46, 720 26 S 1200 6, 1440 26" fill="none" stroke="var(--gold)" stroke-width="17"/><path d="M0 42 C 240 22, 480 62, 720 42 S 1200 22, 1440 42" fill="none" stroke="var(--avocado)" stroke-width="17"/><path d="M0 58 C 240 38, 480 78, 720 58 S 1200 38, 1440 58" fill="none" stroke="var(--teal)" stroke-width="17"/><path d="M0 74 C 240 54, 480 94, 720 74 S 1200 54, 1440 74" fill="none" stroke="var(--rose)" stroke-width="17"/></svg></div>
+  <div class="stripes" aria-hidden="true"><svg viewBox="0 -2 1440 92" preserveAspectRatio="none"><path d="M0 10 C 240 -10, 480 30, 720 10 S 1200 -10, 1440 10" fill="none" stroke="var(--tangerine)" stroke-width="11"/><path d="M0 26 C 240 6, 480 46, 720 26 S 1200 6, 1440 26" fill="none" stroke="var(--gold)" stroke-width="11"/><path d="M0 42 C 240 22, 480 62, 720 42 S 1200 22, 1440 42" fill="none" stroke="var(--avocado)" stroke-width="11"/><path d="M0 58 C 240 38, 480 78, 720 58 S 1200 38, 1440 58" fill="none" stroke="var(--teal)" stroke-width="11"/><path d="M0 74 C 240 54, 480 94, 720 74 S 1200 54, 1440 74" fill="none" stroke="var(--rose)" stroke-width="11"/></svg></div>
 
   <section class="block" id="why">
     <div class="wrap">
@@ -489,7 +623,7 @@
           <ul>
             <li>Built around where you want to go next</li>
             <li>Anonymous profiles with no names, photos, ages or schools</li>
-            <li>No feed to perform for, just honest ambitions</li>
+            <li>Standard levels for experience, not inflated job titles</li>
             <li>You choose who sees the real you, and when</li>
           </ul>
         </div>
@@ -507,6 +641,61 @@
         <div class="step rv"><div class="num">01</div><h3><svg class="t" viewBox="-1.6 -1.6 55.4 59.2"><use href="#t"/></svg>Build your future profile</h3><p>Add your skills, your experience and the direction you want to take. Leave out your name, photo, age and old logos.</p></div>
         <div class="step rv"><div class="num">02</div><h3><svg class="t" viewBox="-1.6 -1.6 55.4 59.2"><use href="#t"/></svg>Get matched forward</h3><p>We connect you with opportunities, mentors and people who are heading the same way, based on potential, not on your past.</p></div>
         <div class="step rv"><div class="num">03</div><h3><svg class="t" viewBox="-1.6 -1.6 55.4 59.2"><use href="#t"/></svg>Reveal on your terms</h3><p>Talk anonymously first. You decide if and when to share who you are.</p></div>
+      </div>
+    </div>
+  </section>
+
+
+  <section class="block" id="inside" style="padding-top:0">
+    <div class="wrap">
+      <div class="rv inside-head">
+        <div class="kicker"><svg class="t" viewBox="-1.6 -1.6 55.4 59.2" aria-hidden="true"><use href="#t"/></svg>An early look</div>
+        <h2>Inside Tomorrows.</h2>
+        <p class="lead">This is how we're designing it. The product will keep evolving as we build it with our first members.</p>
+      </div>
+      <div class="phones">
+        <figure class="ph-item rv">
+          <div class="phone" role="img" aria-label="Example screen: an anonymous future profile">
+            <div class="ph-top"><span class="ph-title">My profile</span><span class="ph-pill">Anonymous</span></div>
+            <div class="ph-id"><span class="ph-av" style="background:var(--ink)"><svg class="t" viewBox="-1.6 -1.6 55.4 59.2" aria-hidden="true"><use href="#t"/></svg></span><div><b>Member 4827</b><small>Sydney · Open to hybrid</small></div></div>
+            <div class="ph-lbl">Where I want to go</div>
+            <div class="ph-big">Head of Product at a climate-tech scale-up</div>
+            <div class="ph-lbl">My skills</div>
+            <div class="ph-tags"><span class="tg t1">Product strategy</span><span class="tg t2">Data</span><span class="tg t3">Coaching</span><span class="tg t4">Team leadership</span></div>
+            <div class="ph-lbl">My level</div>
+            <div class="ph-level"><div class="lv"><i class="on"></i><i class="on"></i><i class="on"></i><i class="on"></i><i class="on"></i><i></i><i></i></div><span><b>Level 5 of 7</b> · Senior leader</span></div>
+            <div class="ph-metrics"><div><b>12</b><small>Years' experience</small></div><div><b>10</b><small>Largest team led</small></div><div><b>$2–5M</b><small>Budget managed</small></div></div>
+            <span class="ph-btn">Edit my profile</span>
+          </div>
+          <figcaption><b>01</b> Build a profile around your future: your skills, a standard level for your experience, and where you want to go. No name, no photo.</figcaption>
+        </figure>
+        <figure class="ph-item rv">
+          <div class="phone" role="img" aria-label="Example screen: anonymous matches">
+            <div class="ph-top"><span class="ph-title">Matches</span><span class="ph-pill">3 new</span></div>
+            <div class="ph-lbl">Matched to your next move</div>
+            <div class="ph-card"><div class="ph-row"><span class="ph-av" style="background:var(--teal)"><svg class="t" viewBox="-1.6 -1.6 55.4 59.2" aria-hidden="true"><use href="#t"/></svg></span><div><b>Head of Product</b><small>Climate-tech scale-up · Sydney</small></div></div><p><span class="lv-tag up">Level 6 · a step up</span> Strong match on product strategy and data.</p><div class="ph-acts"><span class="ph-btn sm">Talk anonymously</span></div></div>
+            <div class="ph-card"><div class="ph-row"><span class="ph-av" style="background:var(--avocado)"><svg class="t" viewBox="-1.6 -1.6 55.4 59.2" aria-hidden="true"><use href="#t"/></svg></span><div><b>Product Lead, Energy</b><small>Listed company · Hybrid</small></div></div><p><span class="lv-tag">Level 5 · new industry</span> Strong match on team leadership.</p><div class="ph-acts"><span class="ph-btn sm">Talk anonymously</span></div></div>
+            <div class="ph-card soft"><div class="ph-row"><span class="ph-av" style="background:var(--rose)"><svg class="t" viewBox="-1.6 -1.6 55.4 59.2" aria-hidden="true"><use href="#t"/></svg></span><div><b>2 mentors</b><small>People who've made this move</small></div></div><div class="ph-acts"><span class="ph-btn sm ghost">Say hello</span></div></div>
+          </div>
+          <figcaption><b>02</b> Get matched on what you can do and where you're heading. Talk anonymously first, and reveal who you are only when you're ready.</figcaption>
+        </figure>
+        <figure class="ph-item rv">
+          <div class="phone" role="img" aria-label="Example screen: booking a Hire Beings session">
+            <div class="ph-top"><span class="ph-title">Hire Beings</span><span class="ph-pill">Events</span></div>
+            <div class="ph-event">
+              <span class="ph-kick">Workshop · Online</span>
+              <b>Interview better</b>
+              <p>Tell your story with confidence and answer the hard questions.</p>
+              <small>Led by a hiring expert · Date to come</small>
+              <span class="ph-btn">Save my seat</span>
+            </div>
+            <div class="ph-lbl">Coming up</div>
+            <div class="ph-mini"><span class="ph-av" style="background:var(--tangerine)"><svg class="t" viewBox="-1.6 -1.6 55.4 59.2" aria-hidden="true"><use href="#t"/></svg></span><div><b>Make the career pivot</b><small>Masterclass</small></div></div>
+            <div class="ph-mini"><span class="ph-av" style="background:var(--gold)"><svg class="t" viewBox="-1.6 -1.6 55.4 59.2" aria-hidden="true"><use href="#t"/></svg></span><div><b>Negotiate your next package</b><small>Workshop</small></div></div>
+            <div class="ph-mini"><span class="ph-av" style="background:var(--teal)"><svg class="t" viewBox="-1.6 -1.6 55.4 59.2" aria-hidden="true"><use href="#t"/></svg></span><div><b>Step up to leadership</b><small>Session</small></div></div>
+          </div>
+          <figcaption><b>03</b> Prepare for the move with Hire Beings: practical sessions led by people, not algorithms.</figcaption>
+        </figure>
       </div>
     </div>
   </section>
@@ -549,10 +738,13 @@
 
   <section class="block" id="founder" style="padding-top:0">
     <div class="wrap founder">
-      <div class="f-card rv">
-        <img src="lisa-romano.jpg" alt="Lisa Romano, founder of Tomorrows" width="800" height="1000" loading="lazy" class="f-photo">
-        <div class="f-tag"><b>Lisa Romano</b><span>Founder, Tomorrows</span></div>
-      </div>
+      <figure class="f-stage rv">
+        <div class="f-art">
+          <svg class="f-back" viewBox="-1.6 -1.6 55.4 59.2" aria-hidden="true"><use href="#t"/></svg>
+          <img src="lisa-romano.webp" alt="Lisa Romano, founder of Tomorrows" width="760" height="1323" loading="lazy" class="f-cut">
+        </div>
+        <figcaption class="f-cap"><b>Lisa Romano</b><span>Founder, Tomorrows</span></figcaption>
+      </figure>
       <div class="rv">
         <div class="kicker"><svg class="t" viewBox="-1.6 -1.6 55.4 59.2"><use href="#t"/></svg>Why Tomorrows exists</div>
         <h2>Recruitment is broken. Tomorrows are fixing it.</h2>
@@ -575,6 +767,7 @@
         <details open><summary>Is Tomorrows free?</summary><p>Yes. Tomorrows is free to join.</p></details>
         <details><summary>Is my profile really anonymous?</summary><p>Yes. Your Tomorrows profile shows your skills, your experience and where you want to go. It doesn't show your name, photo, age or the schools you went to. You decide if and when to reveal who you are to someone.</p></details>
         <details><summary>How is this different from LinkedIn?</summary><p>LinkedIn is built around your past: titles, logos and a feed to perform for. Tomorrows is built around your next move. Matches are based on your skills and ambitions, not on who you know or how you look on paper.</p></details>
+        <details><summary>How do you compare experience without job titles?</summary><p>Job titles mean different things at different companies. We're designing a standard way to describe seniority and experience, using clear levels and measures such as team size and scope, so everyone is compared fairly.</p></details>
         <details><summary>What happens when an employer is interested?</summary><p>You'll talk anonymously first. If you both want to go further, you choose to reveal your identity and take it from there.</p></details>
         <details><summary>What is Hire Beings?</summary><p>Hire Beings is our events program: career prep, led by humans. These are practical, expert-led sessions to help you prepare for your next career, such as interviewing better, negotiating a package or stepping up to leadership. The first sessions will be announced to the waitlist.</p></details>
         <details><summary>When does Tomorrows launch?</summary><p>We're launching in Australia soon. Join the waitlist and you'll be among the first to hear.</p></details>
