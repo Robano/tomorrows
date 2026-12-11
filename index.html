@@ -895,6 +895,7 @@
       els.forEach(el => io.observe(el));
     } else { els.forEach(el => el.classList.add('in')); }
     document.querySelectorAll('[data-role]').forEach(a => a.addEventListener('click', () => { const r = document.getElementById('role-' + a.dataset.role); if (r) r.checked = true; }));
+    const SHEET_URL = 'https://script.google.com/macros/s/AKfycby3mlcr4CqSu67pYgusJ3np28hJ4uYQX9b9LPUj2tY81hrLVnNLx0_aOZB1bFAMM-nLzA/exec';
     const form = document.querySelector('.signup');
     if (form && window.fetch) form.addEventListener('submit', async e => {
       e.preventDefault();
@@ -909,6 +910,11 @@
         clearTimeout(timer);
         const d = await r.json().catch(() => ({}));
         if (!r.ok || d.success !== true) throw 0;
+        try {
+          const row = new URLSearchParams();
+          ['email', 'I am', 'message', 'Email updates'].forEach(k => { const v = fd.get(k); if (v) row.append(k, v); });
+          fetch(SHEET_URL, {method:'POST', mode:'no-cors', body:row, keepalive:true});
+        } catch (_) {}
         const sent = document.createElement('div');
         sent.className = 'sent'; sent.setAttribute('role','status'); sent.tabIndex = -1;
         const asked = (form.querySelector('[name="I am"]:checked') || {}).id === 'role-question';
