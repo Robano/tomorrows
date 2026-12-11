@@ -247,6 +247,47 @@
     .bar .fill{height:100%;border-radius:999px}
     .panel .note{margin-top:20px;font-size:12px;color:var(--g4);display:flex;gap:8px;align-items:center}
     .panel .note .t{width:11px;color:var(--black)}
+
+    /* Employers */
+    .emp{background:var(--black);color:var(--white);border-radius:32px;padding:clamp(40px,6vw,72px);display:grid;grid-template-columns:1.1fr .9fr;gap:clamp(32px,5vw,64px);align-items:center}
+    @media(max-width:900px){.emp{grid-template-columns:1fr}}
+    .emp p{color:#c9c9c5;font-size:18px;margin-top:16px;max-width:46ch}
+    .emp ul{list-style:none;display:grid;gap:14px}
+    .emp li{display:flex;gap:14px;background:#1c1c1c;border-radius:18px;padding:20px}
+    .emp li .t{width:18px;flex:none;margin-top:3px}
+    .emp li b{display:block;font-size:16px;margin-bottom:4px}
+    .emp li span{color:#c9c9c5;font-size:15px}
+
+    /* FAQ */
+    .faq-grid{display:grid;grid-template-columns:.8fr 1.2fr;gap:clamp(32px,5vw,72px);align-items:start}
+    @media(max-width:900px){.faq-grid{grid-template-columns:1fr}}
+    .faq details{border-bottom:1px solid var(--g2);padding:20px 0}
+    .faq details:first-child{border-top:1px solid var(--g2)}
+    .faq summary{font-size:18px;font-weight:700;cursor:pointer;list-style:none;display:flex;justify-content:space-between;gap:20px}
+    .faq summary::-webkit-details-marker{display:none}
+    .faq summary::after{content:"+";font-weight:500;font-size:22px;line-height:1;color:var(--g4);transition:transform .2s}
+    .faq details[open] summary::after{transform:rotate(45deg)}
+    .faq details p{margin-top:12px;color:var(--ink-2);font-size:16px;max-width:60ch}
+    .lead a,.faq a{color:var(--black)}
+
+    /* Sign-up */
+    .cta-grid{display:grid;grid-template-columns:1fr 1fr;gap:clamp(32px,5vw,64px);align-items:center;position:relative;z-index:1}
+    @media(max-width:900px){.cta-grid{grid-template-columns:1fr}}
+    .cta .row{position:static;margin-top:36px}
+    .signup{background:#1c1c1c;border-radius:24px;padding:clamp(22px,3vw,32px);display:grid;gap:18px}
+    .signup fieldset{border:0;display:grid;gap:8px}
+    .signup legend{font-size:13px;font-weight:700;letter-spacing:.12em;text-transform:uppercase;color:#a9a9a5;margin-bottom:10px}
+    .signup fieldset label{cursor:pointer}
+    .signup fieldset input{position:absolute;opacity:0;pointer-events:none}
+    .signup fieldset span{display:block;padding:12px 16px;border-radius:12px;border:1px solid #333;font-size:15px;font-weight:500;transition:border-color .2s,background .2s}
+    .signup fieldset input:checked+span{border-color:var(--gold);background:#262420}
+    .signup fieldset input:focus-visible+span{outline:2px solid var(--gold);outline-offset:2px}
+    .signup .field span{display:block;font-size:13px;font-weight:600;color:#c9c9c5;margin-bottom:8px}
+    .signup .field input{width:100%;font:inherit;font-size:16px;padding:14px 16px;border-radius:12px;border:1px solid #333;background:#111;color:#fff}
+    .signup .field input:focus{outline:none;border-color:var(--gold)}
+    .signup button{justify-content:center;border:0;font:inherit;font-weight:600}
+    .signup small{font-size:12px;color:#8a8a86}
+    .signup small a{color:#c9c9c5}
   </style>
 </head>
 <body>
@@ -260,8 +301,9 @@
       <a href="#" class="nav-logo" aria-label="Tomorrows home"><svg class="logo" viewBox="0 0 550 56.49"><use href="#logo"/></svg></a>
       <div class="nav-links">
         <a href="#how">How it works</a>
-        <a href="#anonymous">Anonymous by design</a>
         <a href="#events">Events</a>
+        <a href="#employers">For employers</a>
+        <a href="#faq">FAQ</a>
       </div>
       <a class="btn btn-dark nav-cta" href="#join">Join the waitlist</a>
     </div>
@@ -275,7 +317,7 @@
         <h1>Your next move, <em>not your last job.</em></h1>
         <p class="sub">Tomorrows is an anonymous professional network built around your future. Share your skills, your experience and where you want to go. No names, no photos and no polished job histories. Then get matched with the opportunities, people and events that will take you there.</p>
         <div class="hero-ctas">
-          <a class="btn btn-dark" href="#join">Start your future profile <svg class="t" viewBox="0 0 52.2 56"><use href="#t"/></svg></a>
+          <a class="btn btn-dark" href="#join">Join the waitlist <svg class="t" viewBox="0 0 52.2 56"><use href="#t"/></svg></a>
           <a class="btn btn-ghost" href="#how">See how it works</a>
         </div>
         <p class="hero-note">Launching in Australia. Early access is open now.</p>
@@ -295,7 +337,7 @@
             <div class="next"><svg class="t" viewBox="0 0 52.2 56"><use href="#t"/></svg>Head of Product at a climate-tech scale-up, within 18 months</div>
             <div class="lbl">Matched to your next move</div>
             <div class="mini"><div class="sq" style="background:var(--teal)"><svg class="t" viewBox="0 0 52.2 56"><use href="#t"/></svg></div><div><b>3 roles that fit your direction</b><span>Shared on merit, not on name</span></div><em>New</em></div>
-            <div class="mini"><div class="sq" style="background:var(--gold)"><svg class="t" viewBox="0 0 52.2 56"><use href="#t"/></svg></div><div><b>Interview like a leader</b><span>Expert-led session · Thursday</span></div><em>Join</em></div>
+            <div class="mini"><div class="sq" style="background:var(--gold)"><svg class="t" viewBox="0 0 52.2 56"><use href="#t"/></svg></div><div><b>Interview like a leader</b><span>Expert-led session</span></div><em>Join</em></div>
             <div class="mini"><div class="sq" style="background:var(--rose)"><svg class="t" viewBox="0 0 52.2 56"><use href="#t"/></svg></div><div><b>2 people who've made this move</b><span>Anonymous mentors</span></div><em>Connect</em></div>
           </div>
         </div>
@@ -316,8 +358,8 @@
     <div class="wrap">
       <div class="rv">
         <div class="kicker"><svg class="t" viewBox="0 0 52.2 56"><use href="#t"/></svg>Why Tomorrows</div>
-        <h2>Other networks look back. We look forward.</h2>
-        <p class="lead">Traditional profiles are a highlight reel of the past, polished and judged on names, faces and logos. Tomorrows focuses on what you can do and where you want to go next.</p>
+        <h2>Judged on what you can do, not who you are.</h2>
+        <p class="lead">Traditional profiles are a highlight reel of the past, judged on names, faces and logos. On Tomorrows those don't appear at all. Your skills, your experience and where you want to go are what count.</p>
       </div>
       <div class="compare">
         <div class="col old rv">
@@ -333,9 +375,9 @@
           <h3><svg class="t" viewBox="0 0 52.2 56"><use href="#t"/></svg>Tomorrows</h3>
           <ul>
             <li>Built around where you want to go next</li>
-            <li>Anonymous profiles judged on skills and experience</li>
+            <li>Anonymous profiles with no names, photos, ages or schools</li>
             <li>No feed to perform for, just honest ambitions</li>
-            <li>Matches that open doors you hadn't considered</li>
+            <li>You choose who sees the real you, and when</li>
           </ul>
         </div>
       </div>
@@ -356,57 +398,91 @@
     </div>
   </section>
 
-  <section class="block" id="anonymous" style="padding-top:0">
-    <div class="wrap">
-      <div class="rv">
-        <div class="kicker"><svg class="t" viewBox="0 0 52.2 56"><use href="#t"/></svg>Anonymous by design</div>
-        <h2>Judged on what you can do, not who you are.</h2>
-        <p class="lead">Bias creeps in when names, faces and pedigrees come first. On Tomorrows, they don't appear at all.</p>
-      </div>
-      <div class="stats">
-        <div class="stat s1 rv"><svg class="t" viewBox="0 0 52.2 56"><use href="#t"/></svg><strong>No names</strong><p>No photos, ages or schools on your profile</p></div>
-        <div class="stat s2 rv"><svg class="t" viewBox="0 0 52.2 56"><use href="#t"/></svg><strong>Skills first</strong><p>What you can do matters more than your title</p></div>
-        <div class="stat s3 rv"><svg class="t" viewBox="0 0 52.2 56"><use href="#t"/></svg><strong>Future focus</strong><p>Your goals drive every match</p></div>
-        <div class="stat s4 rv"><svg class="t" viewBox="0 0 52.2 56"><use href="#t"/></svg><strong>Your call</strong><p>You choose who sees the real you, and when</p></div>
-      </div>
-    </div>
-  </section>
-
   <section class="block" id="events" style="padding-top:0">
     <div class="wrap">
       <div class="rv">
-        <div class="kicker"><svg class="t" viewBox="0 0 52.2 56"><use href="#t"/></svg>Events</div>
+        <div class="kicker"><svg class="t" viewBox="0 0 52.2 56"><use href="#t"/></svg>Events · Coming soon</div>
         <h2>Get ready for your next career.</h2>
-        <p class="lead">Practical sessions led by experts, to help you prepare for the move you want to make.</p>
+        <p class="lead">Practical sessions led by experts, to help you prepare for the move you want to make. Join the waitlist to hear about dates first.</p>
       </div>
       <div class="events">
-        <div class="ev dark rv"><div class="top"><span class="fmt" style="color:#a9a9a5">Workshop</span><svg class="t" viewBox="0 0 52.2 56" style="color:var(--gold)"><use href="#t"/></svg></div><h3>Interview better</h3><p>Tell your story with confidence, answer the hard questions and leave a lasting impression.</p><span class="by">Facilitated by hiring experts</span></div>
-        <div class="ev rv"><div class="top"><span class="fmt">Masterclass</span><svg class="t" viewBox="0 0 52.2 56" style="color:var(--tangerine)"><use href="#t"/></svg></div><h3>Make the career pivot</h3><p>Map your transferable skills and plan a move into a new field or industry.</p><span class="by">Facilitated by career coaches</span></div>
-        <div class="ev rv"><div class="top"><span class="fmt">Workshop</span><svg class="t" viewBox="0 0 52.2 56" style="color:var(--avocado)"><use href="#t"/></svg></div><h3>Negotiate your next package</h3><p>Know your worth and how to ask for it, from salary to flexibility.</p><span class="by">Facilitated by industry experts</span></div>
-        <div class="ev rv"><div class="top"><span class="fmt">Session</span><svg class="t" viewBox="0 0 52.2 56" style="color:var(--teal)"><use href="#t"/></svg></div><h3>Step up to leadership</h3><p>Prepare for your first leadership role and the shift from doing to leading.</p><span class="by">Facilitated by senior leaders</span></div>
-        <div class="ev rv"><div class="top"><span class="fmt">Session</span><svg class="t" viewBox="0 0 52.2 56" style="color:var(--rose)"><use href="#t"/></svg></div><h3>Future-proof your skills</h3><p>See which skills are rising in your field and how to build them.</p><span class="by">Facilitated by specialists</span></div>
-        <div class="ev rv"><div class="top"><span class="fmt">Meet-up</span><svg class="t" viewBox="0 0 52.2 56" style="color:var(--black)"><use href="#t"/></svg></div><h3>Next-move meet-ups</h3><p>Meet people heading in the same direction and learn from those who've already made the move.</p><span class="by">Hosted by Tomorrows</span></div>
+        <div class="ev dark rv"><div class="top"><span class="fmt" style="color:#a9a9a5">Workshop · Coming soon</span><svg class="t" viewBox="0 0 52.2 56" style="color:var(--gold)"><use href="#t"/></svg></div><h3>Interview better</h3><p>Tell your story with confidence, answer the hard questions and leave a lasting impression.</p><span class="by">Facilitated by hiring experts</span></div>
+        <div class="ev rv"><div class="top"><span class="fmt">Masterclass · Coming soon</span><svg class="t" viewBox="0 0 52.2 56" style="color:var(--tangerine)"><use href="#t"/></svg></div><h3>Make the career pivot</h3><p>Map your transferable skills and plan a move into a new field or industry.</p><span class="by">Facilitated by career coaches</span></div>
+        <div class="ev rv"><div class="top"><span class="fmt">Workshop · Coming soon</span><svg class="t" viewBox="0 0 52.2 56" style="color:var(--avocado)"><use href="#t"/></svg></div><h3>Negotiate your next package</h3><p>Know your worth and how to ask for it, from salary to flexibility.</p><span class="by">Facilitated by industry experts</span></div>
+        <div class="ev rv"><div class="top"><span class="fmt">Session · Coming soon</span><svg class="t" viewBox="0 0 52.2 56" style="color:var(--teal)"><use href="#t"/></svg></div><h3>Step up to leadership</h3><p>Prepare for your first leadership role and the shift from doing to leading.</p><span class="by">Facilitated by senior leaders</span></div>
+        <div class="ev rv"><div class="top"><span class="fmt">Session · Coming soon</span><svg class="t" viewBox="0 0 52.2 56" style="color:var(--rose)"><use href="#t"/></svg></div><h3>Future-proof your skills</h3><p>See which skills are rising in your field and how to build them.</p><span class="by">Facilitated by specialists</span></div>
+        <div class="ev rv"><div class="top"><span class="fmt">Meet-up · Coming soon</span><svg class="t" viewBox="0 0 52.2 56" style="color:var(--black)"><use href="#t"/></svg></div><h3>Next-move meet-ups</h3><p>Meet people heading in the same direction and learn from those who've already made the move.</p><span class="by">Hosted by Tomorrows</span></div>
       </div>
     </div>
   </section>
 
-  
+  <section class="block" id="employers" style="padding-top:0">
+    <div class="wrap">
+      <div class="emp rv">
+        <div>
+          <div class="kicker" style="color:#a9a9a5"><svg class="t" viewBox="0 0 52.2 56" style="color:var(--gold)"><use href="#t"/></svg>For employers</div>
+          <h2>Great talent, hired for the right reasons.</h2>
+          <p>Meet people on their skills, experience and ambition, before names, photos or pedigree enter the room. You'll know you're hiring for the right reasons, and you'll find people who actively want to grow in your direction.</p>
+          <div class="hero-ctas"><a class="btn btn-light" href="#join" data-role="employer">Get early employer access <svg class="t" viewBox="0 0 52.2 56"><use href="#t"/></svg></a></div>
+        </div>
+        <ul>
+          <li><svg class="t" viewBox="0 0 52.2 56" style="color:var(--tangerine)"><use href="#t"/></svg><span><b>Less bias, better hires</b>Anonymous profiles keep the focus on capability.</span></li>
+          <li><svg class="t" viewBox="0 0 52.2 56" style="color:var(--gold)"><use href="#t"/></svg><span><b>Candidates who want the move</b>Every profile says where someone wants to go next.</span></li>
+          <li><svg class="t" viewBox="0 0 52.2 56" style="color:var(--avocado)"><use href="#t"/></svg><span><b>Talent you'd otherwise miss</b>Find people whose potential a CV would hide.</span></li>
+        </ul>
+      </div>
+    </div>
+  </section>
+
+  <section class="block" id="faq" style="padding-top:0">
+    <div class="wrap faq-grid">
+      <div class="rv">
+        <div class="kicker"><svg class="t" viewBox="0 0 52.2 56"><use href="#t"/></svg>FAQ</div>
+        <h2>Good questions.</h2>
+        <p class="lead">Anything else? Email <a href="mailto:rob@macademy.com.au">rob@macademy.com.au</a>.</p>
+      </div>
+      <div class="faq rv">
+        <details open><summary>Is my profile really anonymous?</summary><p>Yes. Your Tomorrows profile shows your skills, your experience and where you want to go. It doesn't show your name, photo, age or the schools you went to. You decide if and when to reveal who you are to someone.</p></details>
+        <details><summary>How is this different from LinkedIn?</summary><p>LinkedIn is built around your past: titles, logos and a feed to perform for. Tomorrows is built around your next move. Matches are based on your skills and ambitions, not on who you know or how you look on paper.</p></details>
+        <details><summary>What happens when an employer is interested?</summary><p>You'll talk anonymously first. If you both want to go further, you choose to reveal your identity and take it from there.</p></details>
+        <details><summary>What are the events?</summary><p>Practical, expert-led sessions to help you prepare for your next career, such as interviewing better, negotiating a package or stepping up to leadership. The first events will be announced to the waitlist.</p></details>
+        <details><summary>When does Tomorrows launch?</summary><p>We're launching in Australia soon. Join the waitlist and you'll be among the first to hear.</p></details>
+        <details><summary>What do you do with my waitlist details?</summary><p>We only use them to tell you about the launch and early events. See our <a href="privacy.html">privacy notice</a>.</p></details>
+      </div>
+    </div>
+  </section>
 
   <div class="wrap" id="join">
     <div class="cta rv">
-      <div class="kicker" style="color:#a9a9a5"><svg class="t" viewBox="0 0 52.2 56" style="color:var(--gold)"><use href="#t"/></svg>Early access</div>
-      <h2>Tomorrow starts today.</h2>
-      <p>Join the waitlist to be one of the first to build your future profile when Tomorrows launches.</p>
-      <div class="hero-ctas">
-        <a class="btn btn-light" href="mailto:rob@macademy.com.au?subject=Tomorrows%20waitlist">Join the waitlist <svg class="t" viewBox="0 0 52.2 56"><use href="#t"/></svg></a>
-        <a class="btn btn-ghost" style="background:transparent;color:#fff;border-color:#444" href="mailto:rob@macademy.com.au?subject=Tomorrows%20events">Host or join an event</a>
-      </div>
-      <div class="row" aria-hidden="true">
-        <svg class="t" viewBox="0 0 52.2 56" style="color:var(--tangerine)"><use href="#t"/></svg>
-        <svg class="t" viewBox="0 0 52.2 56" style="color:var(--gold)"><use href="#t"/></svg>
-        <svg class="t" viewBox="0 0 52.2 56" style="color:var(--avocado)"><use href="#t"/></svg>
-        <svg class="t" viewBox="0 0 52.2 56" style="color:var(--teal)"><use href="#t"/></svg>
-        <svg class="t" viewBox="0 0 52.2 56" style="color:var(--rose)"><use href="#t"/></svg>
+      <div class="cta-grid">
+        <div>
+          <div class="kicker" style="color:#a9a9a5"><svg class="t" viewBox="0 0 52.2 56" style="color:var(--gold)"><use href="#t"/></svg>Early access</div>
+          <h2>Tomorrow starts today.</h2>
+          <p>Join the waitlist to be one of the first on Tomorrows, and the first to hear about upcoming events.</p>
+          <div class="row" aria-hidden="true">
+            <svg class="t" viewBox="0 0 52.2 56" style="color:var(--tangerine)"><use href="#t"/></svg>
+            <svg class="t" viewBox="0 0 52.2 56" style="color:var(--gold)"><use href="#t"/></svg>
+            <svg class="t" viewBox="0 0 52.2 56" style="color:var(--avocado)"><use href="#t"/></svg>
+            <svg class="t" viewBox="0 0 52.2 56" style="color:var(--teal)"><use href="#t"/></svg>
+            <svg class="t" viewBox="0 0 52.2 56" style="color:var(--rose)"><use href="#t"/></svg>
+          </div>
+        </div>
+        <form class="signup" action="https://formsubmit.co/rob@macademy.com.au" method="POST">
+          <input type="hidden" name="_subject" value="New Tomorrows waitlist sign-up">
+          <input type="hidden" name="_next" value="https://thetomorrows.com.au/thanks.html">
+          <input type="hidden" name="_template" value="table">
+          <input type="hidden" name="_captcha" value="false">
+          <input type="text" name="_honey" style="display:none" tabindex="-1" autocomplete="off">
+          <fieldset>
+            <legend>I'm…</legend>
+            <label><input type="radio" name="I am" value="Looking for my next move" checked><span>Looking for my next move</span></label>
+            <label><input type="radio" name="I am" value="Hiring" id="role-employer"><span>Hiring</span></label>
+            <label><input type="radio" name="I am" value="An expert who'd like to run events"><span>An expert who'd like to run events</span></label>
+          </fieldset>
+          <label class="field"><span>Email</span><input type="email" name="email" required placeholder="you@example.com" autocomplete="email"></label>
+          <button class="btn btn-light" type="submit">Join the waitlist <svg class="t" viewBox="0 0 52.2 56"><use href="#t"/></svg></button>
+          <small>We'll only use your email to tell you about Tomorrows. <a href="privacy.html">Privacy notice</a></small>
+        </form>
       </div>
     </div>
   </div>
@@ -417,7 +493,9 @@
       <nav aria-label="Footer">
         <a href="#how">How it works</a>
         <a href="#events">Events</a>
-        <a href="mailto:rob@macademy.com.au">rob@macademy.com.au</a>
+        <a href="#employers">For employers</a>
+        <a href="#faq">FAQ</a>
+        <a href="privacy.html">Privacy</a>
       </nav>
       <span>&copy; <span id="y">2026</span> Tomorrows</span>
     </div>
@@ -432,6 +510,7 @@
       const io = new IntersectionObserver(es => es.forEach(e => { if (e.isIntersecting) { e.target.classList.add('in'); io.unobserve(e.target); } }), {threshold:.12});
       els.forEach(el => io.observe(el));
     } else { els.forEach(el => el.classList.add('in')); }
+    document.querySelectorAll('[data-role="employer"]').forEach(a => a.addEventListener('click', () => { document.getElementById('role-employer').checked = true; }));
   </script>
 </body>
 </html>
